@@ -368,3 +368,23 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .page-title .seat-row { display: block; width: min(100%, 31rem); height: auto; margin-top: 1.4rem; overflow: visible; }
 .seat-row .hu { fill: var(--green); }
 .seat-row .ai { fill: none; stroke: var(--brass); stroke-width: 2; }
+
+/* ---------- Application form ---------- */
+.apply .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.apply .field { margin: 0 0 1.5rem; max-width: var(--measure); }
+.apply .field > label { display: block; font-family: var(--sans); font-weight: 600; font-size: 1rem; color: var(--ink); margin-bottom: 0.3rem; }
+.apply .hint { display: block; font-size: 0.98rem; line-height: 1.45; color: var(--ink-soft); margin-bottom: 0.5rem; }
+.apply input[type="text"], .apply input[type="email"], .apply select, .apply textarea {
+  display: block; width: 100%; box-sizing: border-box; font: inherit; font-family: var(--sans); font-size: 1rem; line-height: 1.45;
+  color: var(--ink); background: var(--white); border: 1px solid #8a9a94; border-radius: 2px; padding: 0.65rem 0.75rem;
+}
+.apply .section.tint input[type="text"], .apply .section.tint input[type="email"], .apply .section.tint select, .apply .section.tint textarea { background: var(--paper); }
+.apply textarea { resize: vertical; min-height: 5rem; }
+.apply input:focus-visible, .apply select:focus-visible, .apply textarea:focus-visible { outline: 3px solid var(--brass); outline-offset: 1px; border-color: var(--green); }
+.apply .check { display: grid; grid-template-columns: 1.4rem minmax(0, 1fr); gap: 0.75rem; align-items: start; max-width: var(--measure); padding-block: 0.8rem; border-top: 1px solid var(--rule); cursor: pointer; }
+.apply .check input { width: 1.25rem; height: 1.25rem; margin: 0.2rem 0 0; accent-color: var(--green); }
+.apply .subhead { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; margin: 2rem 0 1rem; }
+.apply .subhead:first-of-type { margin-top: 1.5rem; }
+.apply button.button { font: inherit; font-family: var(--sans); font-weight: 600; font-size: 1.05rem; border: 0; cursor: pointer; background: var(--green); color: var(--white); padding: 0.9rem 1.6rem; }
+.apply button.button:hover { background: var(--green-deep); color: var(--white); }
+.apply button.button:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
