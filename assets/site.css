@@ -388,3 +388,8 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .apply button.button { font: inherit; font-family: var(--sans); font-weight: 600; font-size: 1.05rem; border: 0; cursor: pointer; background: var(--green); color: var(--white); padding: 0.9rem 1.6rem; }
 .apply button.button:hover { background: var(--green-deep); color: var(--white); }
 .apply button.button:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+
+/* ---------- Newsletter sign-up ---------- */
+.signup { max-width: 30rem; margin-top: 1.5rem; }
+.signup .field { margin-bottom: 1.1rem; }
+.signup .small { font-size: 0.95rem; color: var(--ink-soft); margin-top: 0.9rem; }
