@@ -365,6 +365,6 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .split.head { margin-bottom: 0.5rem; }
 .split.head > :first-child h2 { position: static; }
 .band .split p { color: #c6d3ce; }
-.page-title .seat-row { display: block; width: calc(4.26 * clamp(2.1rem, 5vw, 3.75rem)); height: auto; margin-top: 1.5rem; overflow: visible; }
+.page-title .seat-row { display: block; width: min(100%, 31rem); height: auto; margin-top: 1.4rem; overflow: visible; }
 .seat-row .hu { fill: var(--green); }
-.seat-row .ai { fill: none; stroke: var(--brass); stroke-width: 1.2; }
+.seat-row .ai { fill: none; stroke: var(--brass); stroke-width: 2; }
