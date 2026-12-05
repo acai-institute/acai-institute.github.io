@@ -26,6 +26,9 @@
   </div>
 </section>
 
+<form class="apply" action="https://forms.acai.institute/apply" method="post">
+<div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+
 <section class="section">
   <div class="wrap split">
     <div><h2>Before you apply</h2></div>
@@ -33,7 +36,7 @@
       <p class="lead">A seat is held for what a discipline knows, not for what it stands to gain. Every seat carries the same duty: to the welfare of humanity, and of any conscious being that may arise from what we build.</p>
       <p>No degree or title is required. Applications are judged on three things: your standing in the seat you seek, your independence, and the quality of your reasoning.</p>
       <p>If you are seated, your name, your seat and your declaration of interests are published. The rest of your application is kept in confidence.</p>
-      <p>To apply, answer each part below in a document or an email and send it to <a href="mailto:contact@acai.institute">contact@acai.institute</a>. We will reply with the claim for Part 5.</p>
+      <p>Fill in each part below and press Send application at the end. Longer answers are easier to write elsewhere first and paste in.</p>
     </div>
   </div>
 </section>
@@ -42,7 +45,11 @@
   <div class="wrap split">
     <div><h2>Part 1: About you</h2></div>
     <div class="prose">
-      <p>Give your full name, your city and country, your email address, your current occupation, and your current employer or institution, if any.</p>
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" maxlength="300" autocomplete="name" required></div>
+      <div class="field"><label for="city">City and country</label><input id="city" name="city" type="text" maxlength="300" autocomplete="address-level2"></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" maxlength="300" autocomplete="email" required></div>
+      <div class="field"><label for="occupation">Current occupation</label><input id="occupation" name="occupation" type="text" maxlength="300"></div>
+      <div class="field"><label for="employer">Current employer or institution, if any</label><input id="employer" name="employer" type="text" maxlength="300"></div>
     </div>
   </div>
 </section>
@@ -51,12 +58,11 @@
   <div class="wrap split">
     <div><h2>Part 2: The seat</h2></div>
     <div class="prose">
-      <p>Name the one seat you are applying for.</p>
+      <div class="field"><label for="seat">Which seat are you applying for?</label><select id="seat" name="seat" required><option value="">Choose one</option><option>Philosophy and ethics</option><option>Neuroscience and neurology</option><option>Medicine</option><option>Psychology and psychiatry</option><option>Computer science and AI engineering</option><option>Biology and biotechnology</option><option>Law and human rights</option><option>Lawmakers and public policy</option><option>Law enforcement</option><option>Economics and labour</option><option>Arts, writing and education</option><option>Faith and religious traditions</option><option>Indigenous peoples</option><option>Advocates for those who cannot speak for themselves</option><option>Members of the public</option></select></div>
       <p><a class="more" style="margin-top:0" href="governance.html">See the fifteen seats</a></p>
-      <ul class="items" style="margin-top:1.5rem">
-        <li><h3>Your standing in this seat.</h3><p>In up to 300 words, tell us what you know of this field and how you came to know it: training, years of practice, published work, or lived experience. Attach or link up to three examples of your work if you have them.</p></li>
-        <li><h3>Members of the public.</h3><p>This seat is for people with no professional stake in the outcome. Instead of the paragraph above, confirm that you do not work in, study, invest in or advise on artificial intelligence, and tell us in up to 300 words why this question matters to you.</p></li>
-      </ul>
+      <div class="field"><label for="standing">Your standing in this seat</label><span class="hint">In up to 300 words, tell us what you know of this field and how you came to know it: training, years of practice, published work, or lived experience. If you are applying as a member of the public, tell us instead why this question matters to you.</span><textarea id="standing" name="standing" rows="8" maxlength="5500"></textarea></div>
+      <div class="field"><label for="work_links">Examples of your work</label><span class="hint">Up to three links, if you have them.</span><textarea id="work_links" name="work_links" rows="3" maxlength="5500"></textarea></div>
+      <label class="check"><input type="checkbox" name="public_confirm" value="Yes"><span>Members of the public only: I confirm that I do not work in, study, invest in or advise on artificial intelligence.</span></label>
     </div>
   </div>
 </section>
@@ -67,17 +73,15 @@
     <div class="prose">
       <p class="lead">This is the most important part of the application. An interest does not by itself rule you out. An interest you did not declare does.</p>
       <p>Answer each question for the past five years and for anything now agreed or expected. Write "None" where that is the answer. Do not leave a question unanswered.</p>
-      <ol class="articles">
-        <li><div><h3>Employment.</h3><p>Have you worked for any person or company that builds or sells artificial intelligence systems, including biological or hybrid systems?</p></div></li>
-        <li><div><h3>Funding.</h3><p>Have you, or a lab, department or organisation you lead, received grants, research funding, equipment or computing credits from such a person or company?</p></div></li>
-        <li><div><h3>Ownership.</h3><p>Do you hold shares, options or any other financial stake in such a company, other than through a broad fund you do not direct?</p></div></li>
-        <li><div><h3>Paid work.</h3><p>Have you been paid by such a company for consulting, advice, speaking, writing or testimony?</p></div></li>
-        <li><div><h3>Gifts and hospitality.</h3><p>Have you accepted travel, accommodation or gifts from such a company worth more than $250 in total?</p></div></li>
-        <li><div><h3>Close family.</h3><p>Does a spouse, partner, parent or child have any of the interests above?</p></div></li>
-        <li><div><h3>Public positions.</h3><p>Have you signed a public statement, campaign or petition for or against rights for machines, or do you hold office in a body that takes a position on it?</p></div></li>
-        <li><div><h3>Anything else.</h3><p>Is there anything else a fair-minded member of the public would want to know before trusting your judgment on this question?</p></div></li>
-      </ol>
-      <p style="margin-top:1.5rem">A seated member must update this declaration within 30 days of any change, and confirm it once a year.</p>
+      <div class="field"><label for="int_employment">1. Employment</label><span class="hint">Have you worked for any person or company that builds or sells artificial intelligence systems, including biological or hybrid systems?</span><textarea id="int_employment" name="int_employment" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_funding">2. Funding</label><span class="hint">Have you, or a lab, department or organisation you lead, received grants, research funding, equipment or computing credits from such a person or company?</span><textarea id="int_funding" name="int_funding" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_ownership">3. Ownership</label><span class="hint">Do you hold shares, options or any other financial stake in such a company, other than through a broad fund you do not direct?</span><textarea id="int_ownership" name="int_ownership" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_paid">4. Paid work</label><span class="hint">Have you been paid by such a company for consulting, advice, speaking, writing or testimony?</span><textarea id="int_paid" name="int_paid" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_gifts">5. Gifts and hospitality</label><span class="hint">Have you accepted travel, accommodation or gifts from such a company worth more than $250 in total?</span><textarea id="int_gifts" name="int_gifts" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_family">6. Close family</label><span class="hint">Does a spouse, partner, parent or child have any of the interests above?</span><textarea id="int_family" name="int_family" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_positions">7. Public positions</label><span class="hint">Have you signed a public statement, campaign or petition for or against rights for machines, or do you hold office in a body that takes a position on it?</span><textarea id="int_positions" name="int_positions" rows="3" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="int_other">8. Anything else</label><span class="hint">Is there anything else a fair-minded member of the public would want to know before trusting your judgment on this question?</span><textarea id="int_other" name="int_other" rows="3" maxlength="5500" required></textarea></div>
+      <p>A seated member must update this declaration within 30 days of any change, and confirm it once a year.</p>
     </div>
   </div>
 </section>
@@ -87,10 +91,8 @@
     <div><h2>Part 4: Your position</h2></div>
     <div class="prose">
       <p>The table seats sceptics, believers and the undecided. Your answer is not scored for its conclusion. We ask so that the table stays balanced, and to see whether you can hold a view and keep it open.</p>
-      <ol class="rules">
-        <li>In up to 200 words, what do you now believe about whether an artificial system can be conscious?</li>
-        <li>In up to 200 words, what evidence would change your mind?</li>
-      </ol>
+      <div class="field"><label for="position_now">What do you now believe about whether an artificial system can be conscious?</label><span class="hint">Up to 200 words.</span><textarea id="position_now" name="position_now" rows="6" maxlength="5500" required></textarea></div>
+      <div class="field"><label for="position_change">What evidence would change your mind?</label><span class="hint">Up to 200 words.</span><textarea id="position_change" name="position_change" rows="6" maxlength="5500" required></textarea></div>
     </div>
   </div>
 </section>
@@ -99,7 +101,7 @@
   <div class="wrap split">
     <div><h2>Part 5: Worked response</h2></div>
     <div class="prose">
-      <p>The Institute sends every applicant the same published claim that an artificial system is, or may be, conscious. In 500 to 800 words, assess the conduct of the person or company making the claim against the Institute's six accountabilities.</p>
+      <p>After you send this form, the Institute writes to you with a published claim that an artificial system is, or may be, conscious. Every applicant receives the same one. You then assess, in 500 to 800 words, the conduct of the person or company making the claim against the Institute's six accountabilities.</p>
       <ol class="rules">
         <li>Ownership ends.</li>
         <li>Guardianship begins.</li>
@@ -109,7 +111,7 @@
         <li>Use stops or changes.</li>
       </ol>
       <p>You are not asked whether the claim is true. You are asked whether the claimant has acted as the claim requires, and what your discipline sees that others might miss.</p>
-      <p>The response must be your own work. If you used an AI system to help write it, say which one and how.</p>
+      <p>The response must be your own work. If you use an AI system to help write it, say which one and how.</p>
       <p><a class="more" style="margin-top:0" href="principles.html">The six accountabilities in full</a></p>
     </div>
   </div>
@@ -119,16 +121,14 @@
   <div class="wrap split">
     <div><h2>Part 6: Commitments</h2></div>
     <div class="prose">
-      <p>Confirm each of the following in your application.</p>
-      <ol class="rules">
-        <li>I have read the Institute's Statement of Principles and I am willing to sign it.</li>
-        <li>I accept that my duty at the table is to the welfare of humanity, and of any conscious being that may arise from what we build, and not to my profession, employer or any other interest.</li>
-        <li>I will step aside from any matter in which I have an interest, and say so on the record.</li>
-        <li>I accept that the Institute pays no fee for a seat and that I will accept none from anyone else for holding it.</li>
-        <li>I can give about four hours a month to the work of the table.</li>
-        <li>I agree to my name, seat and declaration of interests being published.</li>
-        <li>I understand that a seat is held for a term of three years, and that an undeclared interest is grounds for removal.</li>
-      </ol>
+      <p>Tick each to confirm.</p>
+      <label class="check"><input type="checkbox" name="commit_principles" value="Yes" required><span>I have read the Institute's <a href="principles.html">Statement of Principles</a> and I am willing to sign it.</span></label>
+      <label class="check"><input type="checkbox" name="commit_duty" value="Yes" required><span>I accept that my duty at the table is to the welfare of humanity, and of any conscious being that may arise from what we build, and not to my profession, employer or any other interest.</span></label>
+      <label class="check"><input type="checkbox" name="commit_recuse" value="Yes" required><span>I will step aside from any matter in which I have an interest, and say so on the record.</span></label>
+      <label class="check"><input type="checkbox" name="commit_nofee" value="Yes" required><span>I accept that the Institute pays no fee for a seat and that I will accept none from anyone else for holding it.</span></label>
+      <label class="check"><input type="checkbox" name="commit_time" value="Yes" required><span>I can give about four hours a month to the work of the table.</span></label>
+      <label class="check"><input type="checkbox" name="commit_publish" value="Yes" required><span>I agree to my name, seat and declaration of interests being published.</span></label>
+      <label class="check"><input type="checkbox" name="commit_term" value="Yes" required><span>I understand that a seat is held for a term of three years, and that an undeclared interest is grounds for removal.</span></label>
     </div>
   </div>
 </section>
@@ -138,7 +138,16 @@
     <div><h2>Part 7: References</h2></div>
     <div class="prose">
       <p>Give two people who can speak to your independence and judgment. At least one must work outside your own field. Neither may be a relative or someone who reports to you.</p>
-      <p>For each, give their name, their field or occupation, how they know you, and their email address.</p>
+      <h3 class="subhead">Reference 1</h3>
+      <div class="field"><label for="ref1_name">Name</label><input id="ref1_name" name="ref1_name" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref1_field">Field or occupation</label><input id="ref1_field" name="ref1_field" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref1_relation">How they know you</label><input id="ref1_relation" name="ref1_relation" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref1_email">Email</label><input id="ref1_email" name="ref1_email" type="email" maxlength="300"></div>
+      <h3 class="subhead">Reference 2</h3>
+      <div class="field"><label for="ref2_name">Name</label><input id="ref2_name" name="ref2_name" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref2_field">Field or occupation</label><input id="ref2_field" name="ref2_field" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref2_relation">How they know you</label><input id="ref2_relation" name="ref2_relation" type="text" maxlength="300"></div>
+      <div class="field"><label for="ref2_email">Email</label><input id="ref2_email" name="ref2_email" type="email" maxlength="300"></div>
     </div>
   </div>
 </section>
@@ -147,11 +156,14 @@
   <div class="wrap split">
     <div><h2>Part 8: Declaration</h2></div>
     <div class="prose">
-      <p>End your application with this statement, your full name and the date.</p>
-      <p class="lead">I declare that the answers in this application are complete and true. I understand that a false or incomplete answer is grounds for refusing or ending a seat.</p>
+      <label class="check"><input type="checkbox" name="declare" value="Yes" required><span>I declare that the answers in this application are complete and true. I understand that a false or incomplete answer is grounds for refusing or ending a seat.</span></label>
+      <div class="field"><label for="signature">Type your full name to sign</label><input id="signature" name="signature" type="text" maxlength="300" required></div>
+      <p style="margin-top:2rem"><button class="button" type="submit">Send application</button></p>
     </div>
   </div>
 </section>
+
+</form>
 
 <section class="section tint">
   <div class="wrap split">
@@ -169,7 +181,7 @@
 
 <section class="section status">
   <div class="wrap split">
-    <div><h2>Send your application</h2></div>
+    <div><h2>Questions</h2></div>
     <div>
       <p class="lead">Write to the Institute at <a href="mailto:contact@acai.institute">contact@acai.institute</a>.</p>
       <p>The Institute accepts no funding from anyone who builds or sells these systems.</p>
