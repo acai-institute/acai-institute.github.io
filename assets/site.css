@@ -395,8 +395,8 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .signup .small { font-size: 0.95rem; color: var(--ink-soft); margin-top: 0.9rem; }
 
 /* Library */
-details.shelf { border-top: 3px solid var(--ink); }
-details.shelf:first-of-type { margin-top: 3rem; }
+details.shelf { border-top: 1px solid var(--ink); }
+details.shelf:first-of-type { margin-top: 2rem; }
 details.shelf:last-of-type { border-bottom: 1px solid var(--rule); }
 details.shelf > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.1rem; cursor: pointer; list-style: none; font-family: var(--sans); font-weight: 600; font-size: 1.05rem; }
 details.shelf > summary::-webkit-details-marker { display: none; }
@@ -408,3 +408,31 @@ details.shelf .docs { margin-top: 0; border-top: 1px solid var(--rule); }
 details.shelf .docs li:last-child { border-bottom: 0; }
 .docs .note { margin-top: 0.8rem; padding-left: 1rem; border-left: 3px solid var(--brass, #8f6f2c); font-size: 0.97rem; }
 .docs p + p { margin-top: 0.5rem; }
+
+/* Library: main arguments */
+details.argument { border-top: 3px solid var(--ink); }
+details.argument:last-of-type { border-bottom: 1px solid var(--rule); }
+details.argument > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.5rem; cursor: pointer; list-style: none; }
+details.argument > summary::-webkit-details-marker { display: none; }
+details.argument > summary h2 { margin: 0; }
+details.argument > summary:hover h2 { color: var(--green); }
+details.argument > summary .count { font-family: var(--sans); font-size: 0.92rem; color: var(--ink-soft); white-space: nowrap; }
+details.argument > summary .count::after { content: "  +"; }
+details.argument[open] > summary .count::after { content: "  \2212"; }
+details.argument > summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.argument-body { padding: 0 0 3rem clamp(1rem, 4vw, 3rem); }
+
+/* Menu button, narrow screens only */
+.menu-button { display: none; }
+@media (max-width: 52rem) {
+  .js .menu-button { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--sans); font-weight: 600; font-size: 0.95rem; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 4px; padding: 0.6rem 0.85rem; cursor: pointer; }
+  .menu-button .bars { position: relative; display: block; width: 1.15rem; height: 2px; background: currentColor; }
+  .menu-button .bars::before, .menu-button .bars::after { content: ""; position: absolute; left: 0; width: 100%; height: 2px; background: currentColor; }
+  .menu-button .bars::before { top: -6px; }
+  .menu-button .bars::after { top: 6px; }
+  .js .nav { display: none; }
+  .js .nav.open { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0; width: 100%; font-size: 1rem; }
+  .js .nav.open a { padding-block: 0.85rem; border-bottom: 1px solid var(--rule); }
+  .js .nav.open a:last-child { border-bottom: 0; }
+  .js .nav.open a[aria-current="page"] { border-bottom-color: var(--rule); color: var(--green); }
+}
