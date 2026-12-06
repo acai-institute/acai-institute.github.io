@@ -82,7 +82,7 @@ a:hover { color: var(--green-deep); text-decoration-thickness: 2px; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 1.5rem; padding-block: 1.1rem; flex-wrap: wrap;
 }
-.brand { display: flex; align-items: center; gap: 1rem; color: var(--ink); text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 0.7rem; color: var(--ink); text-decoration: none; }
 .brand:hover { color: var(--ink); }
 .brand .mark { width: 3.2rem; height: 3.2rem; flex: none; }
 .mark .hu { fill: var(--green); }
@@ -232,11 +232,11 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 
 .foot { background: var(--green-deep); color: #c9dad3; font-family: var(--sans); font-size: 0.95rem; }
 .foot-grid { display: grid; grid-template-columns: minmax(0, 5fr) repeat(3, minmax(0, 3fr)); gap: 2.5rem; padding-block: clamp(3rem, 6vw, 4.5rem); }
-.foot .mark { width: 3rem; height: 3rem; margin-bottom: 1rem; }
+.foot-lockup { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; color: var(--white); }
+.foot .mark { width: 3.2rem; height: 3.2rem; flex: none; }
 .foot .mark .hu { fill: var(--white); }
 .foot .mark .ai { fill: none; stroke: var(--white); stroke-width: 0.8; r: 1.8px; }
 .foot p { margin: 0 0 0.6rem; max-width: 24rem; line-height: 1.55; }
-.foot-name { color: var(--white); font-weight: 650; font-size: 1.05rem; }
 .foot nav { display: flex; flex-direction: column; gap: 0.6rem; }
 .foot nav h2 { font-family: var(--sans); font-size: 0.95rem; font-weight: 650; color: var(--white); margin: 0 0 0.35rem; letter-spacing: 0; }
 .foot a { color: #c9dad3; text-decoration: none; }
