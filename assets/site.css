@@ -271,11 +271,11 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .with-figure { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
 .with-figure .roundtable { justify-self: center; max-width: 24rem; }
 .docs { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 3px solid var(--ink); }
-.docs li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) auto; gap: 1rem 2rem; padding-block: 1.5rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.docs li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 11rem; gap: 1rem 2rem; padding-block: 1.5rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
 .docs .kind { font-family: var(--sans); font-size: 0.92rem; color: var(--ink-soft); }
 .docs h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin: 0 0 0.3rem; }
 .docs p { margin: 0; font-size: 1rem; }
-.docs .state { font-family: var(--sans); font-size: 0.92rem; white-space: nowrap; }
+.docs .state { font-family: var(--sans); font-size: 0.92rem; text-align: right; }
 .entry { border: 1px solid var(--rule); background: var(--white); margin-top: 2rem; max-width: 44rem; }
 .entry dl { margin: 0; }
 .entry div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1rem; padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--mist); }
