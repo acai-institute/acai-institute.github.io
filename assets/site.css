@@ -1,25 +1,18 @@
 /* Artificial Consciousness Accountability Institute — site styles
-   Palette: ink, paper, register green, mist, brass. Type: Literata (reading), Public Sans (interface). */
+   Palette: ink, paper, register green, mist, brass. Type: Public Sans throughout. */
 
-@font-face {
-  font-family: "Literata";
-  src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5.3.0/files/literata-latin-wght-normal.woff2") format("woff2");
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Literata";
-  src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5.3.0/files/literata-latin-wght-italic.woff2") format("woff2");
-  font-weight: 200 900;
-  font-style: italic;
-  font-display: swap;
-}
 @font-face {
   font-family: "Public Sans";
   src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/public-sans@5.3.0/files/public-sans-latin-wght-normal.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/public-sans@5.3.0/files/public-sans-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
   font-display: swap;
 }
 
@@ -35,7 +28,7 @@
   --brass: #8f6f2c;
   --brass-light: #d9c08a;
 
-  --serif: "Literata", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --serif: "Public Sans", "Helvetica Neue", Arial, sans-serif;
   --sans: "Public Sans", "Helvetica Neue", Arial, sans-serif;
 
   --measure: 34rem;
@@ -54,8 +47,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 1.125rem;
-  line-height: 1.65;
+  font-size: 1.0625rem;
+  line-height: 1.6;
   font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
 }
@@ -103,10 +96,10 @@ a:hover { color: var(--green-deep); text-decoration-thickness: 2px; }
   min-height: min(46rem, 88vh); padding-block: clamp(3rem, 7vw, 5.5rem);
 }
 .hero h1 {
-  font-weight: 400;
-  font-size: clamp(2.3rem, 4.6vw, 3.8rem);
-  line-height: 1.04;
-  letter-spacing: -0.02em;
+  font-weight: 650;
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.024em;
   margin: 0;
   text-wrap: balance;
 }
@@ -149,8 +142,8 @@ a:hover { color: var(--green-deep); text-decoration-thickness: 2px; }
 .split > :first-child h2 { position: sticky; top: 6rem; }
 
 h2 {
-  font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.15;
-  letter-spacing: -0.012em; margin: 0 0 1rem; text-wrap: balance;
+  font-weight: 600; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2;
+  letter-spacing: -0.015em; margin: 0 0 1rem; text-wrap: balance;
 }
 h3 { font-family: var(--sans); font-weight: 650; font-size: 1.05rem; line-height: 1.3; margin: 0 0 0.35rem; }
 p { margin: 0 0 1.1rem; max-width: var(--measure); }
@@ -163,14 +156,14 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .ledger-head, .ledger-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1rem, 4vw, 4rem); }
 .ledger-head { font-family: var(--sans); font-weight: 650; font-size: 0.95rem; padding-block: 0.7rem; border-bottom: 1px solid var(--ink); }
 .ledger-row { padding-block: 1.35rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
-.ledger-row dt { font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.2; font-weight: 500; }
+.ledger-row dt { font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.25; font-weight: 600; }
 .ledger-row dd { margin: 0; }
 .ledger-row dd p { margin: 0; }
 .ledger dl { margin: 0; }
 .ledger-claim {
   background: var(--green-deep); color: var(--white);
   padding: clamp(1.25rem, 3vw, 2rem); margin-top: 2.5rem;
-  font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.35; font-style: italic; font-weight: 300;
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.35; font-style: normal; font-weight: 400;
 }
 .ledger-claim p { max-width: 40rem; margin: 0; }
 .ledger-claim .by { font-family: var(--sans); font-style: normal; font-weight: 500; font-size: 0.95rem; margin-top: 0.9rem; color: var(--brass-light); }
@@ -201,7 +194,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 
 .page-title { background: var(--white); border-bottom: 1px solid var(--rule); }
 .page-title .wrap { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3rem); }
-.page-title h1 { font-weight: 400; font-size: clamp(2.1rem, 5vw, 3.75rem); line-height: 1.06; letter-spacing: -0.018em; margin: 0 0 1rem; max-width: 20ch; }
+.page-title h1 { font-weight: 650; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.08; letter-spacing: -0.022em; margin: 0 0 1rem; max-width: 20ch; }
 .page-title p { font-size: 1.2rem; line-height: 1.5; color: var(--ink-soft); margin: 0; }
 
 .prose p, .prose li { max-width: var(--measure); }
@@ -257,7 +250,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .pgrid { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: pg; border-top: 3px solid var(--ink); }
 .pgrid li { counter-increment: pg; padding: 1.4rem 1.25rem 1.6rem 0; border-bottom: 1px solid var(--rule); }
 .pgrid li::before { content: counter(pg); display: block; font-size: 2.4rem; line-height: 1; color: var(--brass); margin-bottom: 0.75rem; }
-.pgrid span { font-size: 1.15rem; line-height: 1.3; font-weight: 500; display: block; max-width: 13rem; }
+.pgrid span { font-size: 1.1rem; line-height: 1.3; font-weight: 600; display: block; max-width: 13rem; }
 .more { display: inline-block; margin-top: 2rem; font-family: var(--sans); font-weight: 600; }
 
 /* ---------- Large statement ---------- */
@@ -273,7 +266,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .docs { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 3px solid var(--ink); }
 .docs li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 11rem; gap: 1rem 2rem; padding-block: 1.5rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
 .docs .kind { font-family: var(--sans); font-size: 0.95rem; color: var(--ink-soft); }
-.docs h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin: 0 0 0.3rem; }
+.docs h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; margin: 0 0 0.3rem; }
 .docs p { margin: 0; font-size: 1rem; }
 .docs .state { font-family: var(--sans); font-size: 0.95rem; text-align: right; }
 .entry { border: 1px solid var(--rule); background: var(--white); margin-top: 2rem; max-width: 44rem; }
@@ -284,7 +277,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .entry dd { margin: 0; font-size: 1rem; color: var(--ink-soft); }
 .ways { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
 .ways li { border-top: 3px solid var(--green); padding-top: 1.1rem; }
-.ways h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 0.5rem; }
+.ways h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; margin-bottom: 0.5rem; }
 .ways p { font-size: 1rem; margin: 0 0 0.75rem; }
 
 /* ---------- Opening sequence: one orchestrated moment on the home hero ---------- */
