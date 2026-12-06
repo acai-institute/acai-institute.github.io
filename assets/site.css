@@ -412,9 +412,9 @@ details.shelf .docs li:last-child { border-bottom: 0; }
 /* Library: main arguments */
 details.argument { border-top: 3px solid var(--ink); }
 details.argument:last-of-type { border-bottom: 1px solid var(--rule); }
-details.argument > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.5rem; cursor: pointer; list-style: none; }
+details.argument > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.15rem; cursor: pointer; list-style: none; }
 details.argument > summary::-webkit-details-marker { display: none; }
-details.argument > summary h2 { margin: 0; }
+details.argument > summary h2 { margin: 0; font-family: var(--sans); font-weight: 600; font-size: 1.3rem; line-height: 1.3; letter-spacing: 0; }
 details.argument > summary:hover h2 { color: var(--green); }
 details.argument > summary .count { font-family: var(--sans); font-size: 0.92rem; color: var(--ink-soft); white-space: nowrap; }
 details.argument > summary .count::after { content: "  +"; }
