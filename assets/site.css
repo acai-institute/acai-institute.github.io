@@ -403,6 +403,34 @@ details.shelf .docs li:last-child { border-bottom: 0; }
 .docs .note { margin-top: 0.8rem; padding-left: 1rem; border-left: 3px solid var(--brass, #8f6f2c); font-size: 0.97rem; }
 .docs p + p { margin-top: 0.5rem; }
 
+/* The record: claims */
+.claims { margin-top: 1.5rem; }
+.claims .group { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; font-family: var(--sans); font-weight: 600; font-size: 1.3rem; margin: 2.75rem 0 0; padding-bottom: 0.8rem; border-bottom: 3px solid var(--ink); }
+.claims .group:first-child { margin-top: 0; }
+.claims .group .count { font-weight: 400; font-size: 0.95rem; color: var(--ink-soft); }
+details.claimant { border-bottom: 1px solid var(--rule); }
+details.claimant > summary { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 1rem; gap: 1.25rem; align-items: baseline; padding-block: 1rem; cursor: pointer; list-style: none; }
+details.claimant > summary::-webkit-details-marker { display: none; }
+details.claimant > summary::after { content: "+"; font-family: var(--sans); color: var(--ink-soft); text-align: right; grid-column: 3; }
+details.claimant[open] > summary::after { content: "\2212"; }
+details.claimant > summary:hover strong { color: var(--green); }
+details.claimant > summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+details.claimant .who strong { display: block; font-weight: 600; font-size: 1.05rem; }
+details.claimant .who .role { display: block; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.4; }
+details.claimant .headline { font-size: 1rem; line-height: 1.5; }
+.claimant-body { padding: 0 0 1.75rem; }
+.claimant-body dl { margin: 0 0 1rem; border: 1px solid var(--rule); background: var(--white); max-width: 52rem; margin-left: auto; }
+.claimant-body dl > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1rem; padding: 0.8rem 1.1rem; border-bottom: 1px solid var(--mist); }
+.claimant-body dl > div:last-child { border-bottom: 0; }
+.claimant-body dt { font-family: var(--sans); font-weight: 650; font-size: 0.95rem; }
+.claimant-body dd { margin: 0; font-size: 1rem; }
+@media (max-width: 52rem) {
+  details.claimant > summary { grid-template-columns: minmax(0, 1fr) 1rem; gap: 0.4rem 1rem; }
+  details.claimant > summary > * { grid-column: 1; }
+  details.claimant > summary::after { grid-column: 2; grid-row: 1; }
+  .claimant-body dl > div { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+}
+
 /* Library: main arguments */
 details.argument { border-top: 3px solid var(--ink); }
 details.argument:last-of-type { border-bottom: 1px solid var(--rule); }
