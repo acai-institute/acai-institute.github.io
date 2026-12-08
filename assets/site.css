@@ -424,6 +424,8 @@ details.claimant .headline { font-size: 1rem; line-height: 1.5; }
 .claimant-body dl > div:last-child { border-bottom: 0; }
 .claimant-body dt { font-family: var(--sans); font-weight: 650; font-size: 0.95rem; }
 .claimant-body dd { margin: 0; font-size: 1rem; }
+.claimant-body dd p { margin: 0; }
+.claimant-body dd p + p { margin-top: 0.7rem; }
 @media (max-width: 52rem) {
   details.claimant > summary { grid-template-columns: minmax(0, 1fr) 1rem; gap: 0.4rem 1rem; }
   details.claimant > summary > * { grid-column: 1; }
