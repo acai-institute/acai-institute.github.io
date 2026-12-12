@@ -471,3 +471,10 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 .disciplines .held:hover { text-decoration: underline; }
 .claims.holders { margin-top: 3rem; }
 .claims.holders details.claimant { scroll-margin-top: 6rem; }
+.claims .chair { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 1rem; gap: 1.25rem; align-items: baseline; padding-block: 1rem; border-bottom: 1px solid var(--rule); }
+.claims .chair .who strong { display: block; font-weight: 600; font-size: 1.05rem; }
+.claims .chair .who .role { display: block; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.4; }
+.claims .chair .headline { font-size: 1rem; line-height: 1.5; }
+@media (max-width: 52rem) {
+  .claims .chair { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+}
