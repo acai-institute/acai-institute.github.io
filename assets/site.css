@@ -464,3 +464,10 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
   .js .nav.open a[href="library.html"] { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-weight: 600; border-left: 3px solid var(--brass); padding-left: 0.75rem; }
   .js .nav.open a[href="library.html"]:not([aria-current])::after { content: "Start here"; font-weight: 400; font-size: 0.85rem; color: var(--ink-soft); }
 }
+
+/* The table: seat holders */
+.disciplines .held { display: block; margin-top: 0.4rem; font-family: var(--sans); font-weight: 600; font-size: 0.95rem; color: var(--green); text-decoration: none; }
+.disciplines .held::before { content: ""; display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--green); margin-right: 0.5rem; }
+.disciplines .held:hover { text-decoration: underline; }
+.claims.holders { margin-top: 3rem; }
+.claims.holders details.claimant { scroll-margin-top: 6rem; }
