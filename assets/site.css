@@ -234,6 +234,9 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 .foot nav h2 { font-family: var(--sans); font-size: 0.95rem; font-weight: 650; color: var(--white); margin: 0 0 0.35rem; letter-spacing: 0; }
 .foot a { color: #c9dad3; text-decoration: none; }
 .foot a:hover { color: var(--white); text-decoration: underline; }
+.foot .social { display: flex; gap: 0.9rem; margin-top: 0.2rem; }
+.foot .social a { display: inline-flex; }
+.foot .social svg { width: 1.25rem; height: 1.25rem; fill: currentColor; }
 
 /* ---------- Dark band: the three jobs ---------- */
 
