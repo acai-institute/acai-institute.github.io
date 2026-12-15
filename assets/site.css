@@ -223,7 +223,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
 
 /* ---------- Footer ---------- */
 
-.foot { background: var(--green-deep); color: #c9dad3; font-family: var(--sans); font-size: 0.95rem; }
+.foot { background: #04201b; border-top: 1px solid rgba(255,255,255,0.08); color: #c9dad3; font-family: var(--sans); font-size: 0.95rem; }
 .foot-grid { display: grid; grid-template-columns: minmax(0, 5fr) repeat(3, minmax(0, 3fr)); gap: 2.5rem; padding-block: clamp(3rem, 6vw, 4.5rem); }
 .foot-lockup { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; color: var(--white); }
 .foot .mark { width: 3.2rem; height: 3.2rem; flex: none; }
