@@ -1,10 +1,13 @@
 /* What's new: edit this list only. Newest first; keep about two weeks. */
 (function () {
+  function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
+  window.addEventListener("hashchange", openHash); openHash();
   var items = [
     ["15 Dec", "library.html#capability-consciousness", "Library: Capability vs. Consciousness"],
     ["15 Dec", "library.html#precaution-progress", "Library: Precaution as a Principle"],
-    ["12 Dec", "governance.html", "The table: first seats filled"],
+    ["12 Dec", "governance.html#wideman", "The table welcomes Kim Wideman", "Psychology and psychiatry. We are grateful to have her counsel at the table."],
     ["11 Dec", "principles.html", "Principles: independence and declared interests"],
+    ["10 Dec", "governance.html#alomar", "The table welcomes Dr. Gaspar Alomar Serrallach", "Medicine. The first seat filled, and an honour to the Institute."],
     ["8 Dec", "record.html", "The record of claims"]
   ];
   var btn = document.querySelector(".whatsnew-btn"), panel = document.getElementById("whatsnew-panel");
@@ -13,7 +16,9 @@
   items.forEach(function (it) {
     var li = document.createElement("li"), d = document.createElement("span"), a = document.createElement("a");
     d.className = "when"; d.textContent = it[0]; a.href = it[1]; a.textContent = it[2];
-    li.appendChild(d); li.appendChild(a); ul.appendChild(li);
+    var t = document.createElement("span"); t.className = "what"; t.appendChild(a);
+    if (it[3]) { var n = document.createElement("span"); n.className = "note"; n.textContent = it[3]; t.appendChild(n); }
+    li.appendChild(d); li.appendChild(t); ul.appendChild(li);
   });
   panel.appendChild(ul);
   var box0 = btn.parentNode, nav = document.getElementById("site-nav"), menu = document.querySelector(".menu-button"), narrow = window.matchMedia("(max-width: 52rem)");
