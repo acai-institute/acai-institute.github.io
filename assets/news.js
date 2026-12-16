@@ -21,6 +21,8 @@
     li.appendChild(d); li.appendChild(t); ul.appendChild(li);
   });
   panel.appendChild(ul);
+  var up = document.createElement("span"); up.className = "whatsnew-date"; up.textContent = "Updated " + items[0][0];
+  btn.parentNode.appendChild(up);
   var box0 = btn.parentNode, nav = document.getElementById("site-nav"), menu = document.querySelector(".menu-button"), narrow = window.matchMedia("(max-width: 52rem)");
   function place() {
     if (narrow.matches && menu) { if (menu.nextSibling !== box0) menu.parentNode.insertBefore(box0, menu.nextSibling); box0.classList.add("beside-menu"); }
