@@ -317,7 +317,7 @@ p { margin: 0 0 1.1rem; max-width: var(--measure); }
   .docs .state { text-align: left; }
   .entry div { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
   .ways { grid-template-columns: minmax(0, 1fr); }
-  .masthead { position: static; }
+  .masthead { position: relative; z-index: 20; }
 }
 
 @media print {
@@ -498,6 +498,9 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 .news .when { flex: 0 0 3.6rem; color: var(--ink-soft); }
 .nav .news a { padding: 0; border: 0; color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 52rem) {
+  .whatsnew.beside-menu { margin-left: auto; }
+  .whatsnew.beside-menu .whatsnew-btn { padding: 0.55rem 0.9rem; font-size: 0.95rem; }
+  .whatsnew.beside-menu .whatsnew-panel { right: 0; width: min(22rem, calc(100vw - 2.5rem)); }
   .js .nav.open .whatsnew { display: block; padding-block: 0.85rem; }
   .js .nav.open .whatsnew-panel { position: static; width: auto; box-shadow: none; margin-top: 0.6rem; }
   .js .nav.open .news a { padding: 0; border: 0; display: inline; font-weight: 400; border-left: 0; }

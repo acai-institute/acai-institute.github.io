@@ -16,6 +16,12 @@
     li.appendChild(d); li.appendChild(a); ul.appendChild(li);
   });
   panel.appendChild(ul);
+  var box0 = btn.parentNode, nav = document.getElementById("site-nav"), menu = document.querySelector(".menu-button"), narrow = window.matchMedia("(max-width: 52rem)");
+  function place() {
+    if (narrow.matches && menu) { if (menu.nextSibling !== box0) menu.parentNode.insertBefore(box0, menu.nextSibling); box0.classList.add("beside-menu"); }
+    else if (nav && box0.parentNode !== nav) { nav.appendChild(box0); box0.classList.remove("beside-menu"); }
+  }
+  place(); if (narrow.addEventListener) narrow.addEventListener("change", place);
   btn.hidden = false;
   var box = btn.parentNode, fine = window.matchMedia("(hover: hover) and (min-width: 52.01rem)");
   function set(o) { btn.setAttribute("aria-expanded", String(o)); panel.hidden = !o; }
