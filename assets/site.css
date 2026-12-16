@@ -481,3 +481,8 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 @media (max-width: 52rem) {
   .claims .chair { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
 }
+
+/* What's new (home) */
+details.shelf .news { list-style: none; margin: 0 0 1rem; padding: 0; }
+details.shelf .news li { display: flex; gap: 1rem; padding-block: 0.35rem; font-size: 0.95rem; }
+details.shelf .news .when { flex: 0 0 4rem; color: var(--ink-soft); }
