@@ -6,7 +6,7 @@
 <title>Artificial Consciousness Accountability Institute</title>
 <meta name="description" content="An independent institute that holds those who claim a machine is conscious to what that claim requires of them.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -16,7 +16,7 @@
       <span class="brand-name"><span>Artificial Consciousness</span><span>Accountability Institute</span></span>
     </a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden><span class="bars" aria-hidden="true"></span>Menu</button>
-    <nav class="nav" id="site-nav" aria-label="Main"><a href="about.html">About</a><a href="principles.html">Principles</a><a href="governance.html">The table</a><a href="record.html">The record</a><a href="publications.html">Institute Publications</a><a href="library.html">Library</a><a href="involved.html">Get involved</a></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="about.html">About</a><a href="principles.html">Principles</a><a href="governance.html">The table</a><a href="record.html">The record</a><a href="publications.html">Institute Publications</a><a href="library.html">Library</a><a href="involved.html">Get involved</a><div class="whatsnew"><button type="button" class="whatsnew-btn" aria-expanded="false" aria-controls="whatsnew-panel" hidden>What&rsquo;s new</button><div class="whatsnew-panel" id="whatsnew-panel" hidden></div></div></nav>
   </div>
 </header>
 <main id="main">
@@ -167,16 +167,6 @@
       <p class="lead">The first task is to fill the table.</p>
       <p>Seats will be announced here as they are filled. The public record opens next, and membership follows.</p>
       <p>Write to the Institute at <a href="mailto:contact@acai.institute">contact@acai.institute</a>, or see how to <a href="involved.html">get involved</a>.</p>
-      <details class="shelf" id="whats-new">
-        <summary>What&rsquo;s new<span class="count">Last two weeks</span></summary>
-        <ul class="news">
-          <li><span class="when">15 Dec</span><a href="library.html#capability-consciousness">Library: Capability vs. Consciousness</a></li>
-          <li><span class="when">15 Dec</span><a href="library.html#precaution-progress">Library: Precaution as a Principle</a></li>
-          <li><span class="when">12 Dec</span><a href="governance.html">The table: first seats filled</a></li>
-          <li><span class="when">11 Dec</span><a href="principles.html">Principles: independence and declared interests</a></li>
-          <li><span class="when">8 Dec</span><a href="record.html">The record of claims</a></li>
-        </ul>
-      </details>
     </div>
   </div>
 </section>
@@ -198,5 +188,6 @@
 <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></a>
 <script>(function(){var b=document.querySelector('.to-top');function f(){b.classList.toggle('show',window.scrollY>600);}window.addEventListener('scroll',f,{passive:true});f();})();</script>
 <script>(function(){var b=document.querySelector('.menu-button'),n=document.getElementById('site-nav');if(!b||!n)return;document.documentElement.classList.add('js');b.hidden=false;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);});})();</script>
+<script src="assets/news.js?v=1"></script>
 </body>
 </html>
