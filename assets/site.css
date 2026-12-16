@@ -503,6 +503,7 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 @media (max-width: 52rem) {
   .whatsnew.beside-menu { margin-left: auto; }
   .whatsnew.beside-menu .whatsnew-btn { padding: 0.55rem 0.9rem; font-size: 0.95rem; }
+  .whatsnew.beside-menu .whatsnew-date { left: auto; right: 0; text-align: right; }
   .whatsnew.beside-menu .whatsnew-panel { right: 0; width: min(22rem, calc(100vw - 2.5rem)); }
   .js .nav.open .whatsnew { display: block; padding-block: 0.85rem; }
   .js .nav.open .whatsnew-date { position: static; display: block; text-align: left; margin-top: 0.3rem; }
