@@ -21,10 +21,6 @@
     li.appendChild(d); li.appendChild(t); ul.appendChild(li);
   });
   panel.appendChild(ul);
-  var up = document.createElement("span"); up.className = "whatsnew-date"; var M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], F = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-  var dm = items[0][0].split(" "), mi = M.indexOf(dm[1]), now = new Date(), yr = now.getFullYear() - (mi > now.getMonth() ? 1 : 0);
-  up.textContent = "Updated " + dm[0] + "/" + dm[1] + "/" + String(yr).slice(-2);
-  btn.parentNode.appendChild(up);
   var box0 = btn.parentNode, nav = document.getElementById("site-nav"), menu = document.querySelector(".menu-button"), narrow = window.matchMedia("(max-width: 52rem)");
   function place() {
     if (narrow.matches && menu) { if (menu.nextSibling !== box0) menu.parentNode.insertBefore(box0, menu.nextSibling); box0.classList.add("beside-menu"); }
