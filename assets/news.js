@@ -3,6 +3,7 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
+    ["17 Dec", "principles.html", "Principles: what \u201cmachine\u201d means"],
     ["15 Dec", "library.html#capability-consciousness", "Library: Capability vs. Consciousness"],
     ["15 Dec", "library.html#precaution-progress", "Library: Precaution as a Principle"],
     ["12 Dec", "governance.html#wideman", "The table welcomes Kim Wideman", "Psychology and psychiatry. We are grateful to have her counsel at the table."],
