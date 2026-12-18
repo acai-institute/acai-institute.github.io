@@ -3,6 +3,7 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
+    ["18 Dec", "record.html", "The record: Dario Amodei, Thaddeus Claggett, and Mustafa Suleyman updated"],
     ["17 Dec", "principles.html", "Principles: what \u201cmachine\u201d means"],
     ["15 Dec", "library.html#capability-consciousness", "Library: Capability vs. Consciousness"],
     ["15 Dec", "library.html#precaution-progress", "Library: Precaution as a Principle"],
