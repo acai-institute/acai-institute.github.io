@@ -3,6 +3,7 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
+    ["19 Dec", "governance.html#nielsen", "The table welcomes Jennifer L. Nielsen", "Physical sciences and philosophy. We are glad to have her counsel at the table."],
     ["18 Dec", "record.html", "The record: Anthropic, Dario Amodei, Thaddeus Claggett, and Mustafa Suleyman updated"],
     ["17 Dec", "principles.html", "Principles: what \u201cmachine\u201d means"],
     ["15 Dec", "library.html#capability-consciousness", "Library: Capability vs. Consciousness"],
