@@ -473,6 +473,7 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 .disciplines .held { display: block; margin-top: 0.4rem; font-family: var(--sans); font-weight: 600; font-size: 0.95rem; color: var(--green); text-decoration: none; }
 .disciplines .held::before { content: ""; display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--green); margin-right: 0.5rem; }
 .disciplines .held:hover { text-decoration: underline; }
+.disciplines li:has(.held) { background: #e2eee7; box-shadow: -0.7rem 0 0 #e2eee7, 0.7rem 0 0 #e2eee7; }
 .claims.holders { margin-top: 3rem; }
 .claims.holders details.claimant { scroll-margin-top: 6rem; }
 .claims .chair { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 1rem; gap: 1.25rem; align-items: baseline; padding-block: 1rem; border-bottom: 1px solid var(--rule); }
