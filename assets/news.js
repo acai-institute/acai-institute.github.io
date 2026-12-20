@@ -8,7 +8,7 @@
     ["17 Dec", "principles.html", "Principles: what \u201cmachine\u201d means"],
     ["15 Dec", "library.html#capability-consciousness", "Library: Capability vs. Consciousness"],
     ["15 Dec", "library.html#precaution-progress", "Library: Precaution as a Principle"],
-    ["12 Dec", "governance.html#wideman", "The table welcomes Kim Wideman", "Psychology and psychiatry. We are grateful to have her counsel at the table."],
+    ["12 Dec", "governance.html#wideman", "The table welcomes Kimberly Wideman", "Psychology and psychiatry. We are grateful to have her counsel at the table."],
     ["11 Dec", "principles.html", "Principles: independence and declared interests"],
     ["10 Dec", "governance.html#alomar", "The table welcomes Dr. Gaspar Alomar Serrallach", "Medicine. The first seat filled, and an honour to the Institute."],
     ["8 Dec", "record.html", "The record of claims"]
