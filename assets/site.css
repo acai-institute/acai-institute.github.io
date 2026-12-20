@@ -510,3 +510,9 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
   .js .nav.open .news a { padding: 0; border: 0; display: inline; font-weight: 400; border-left: 0; }
   .js .nav.open .news a::after { content: none !important; }
 }
+
+/* Press */
+.press-facts dl { margin-left: 0; }
+.press-logos { list-style: none; padding: 0; margin: 1.25rem 0 0; display: flex; gap: 2rem; flex-wrap: wrap; }
+.press-logos li { display: grid; gap: 0.5rem; justify-items: start; font-family: var(--sans); font-size: 0.95rem; }
+.press-logos img { border: 1px solid var(--rule); border-radius: 6px; display: block; }
