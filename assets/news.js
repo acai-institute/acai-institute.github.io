@@ -1,6 +1,6 @@
 /* What's new: edit this list only. Newest first; keep about two weeks. */
 (function () {
-  function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
+  function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { for (var e = d; e; e = e.parentElement) if (e.tagName === "DETAILS") e.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
     ["21 Dec", "record.html", "The record: 22 new claimants", "Among them Fei-Fei Li, Martin Rees, Nick Cave, Michio Kaku and Samuel Butler, whose claim dates from 1872."],

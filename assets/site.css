@@ -411,6 +411,17 @@ details.shelf .docs li:last-child { border-bottom: 0; }
 .claims .group { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; font-family: var(--sans); font-weight: 600; font-size: 1.3rem; margin: 2.75rem 0 0; padding-bottom: 0.8rem; border-bottom: 3px solid var(--ink); }
 .claims .group:first-child { margin-top: 0; }
 .claims .group .count { font-weight: 400; font-size: 0.95rem; color: var(--ink-soft); }
+details.claim-group { margin-top: 1rem; }
+details.claim-group:first-child { margin-top: 0; }
+details.claim-group > summary { list-style: none; cursor: pointer; }
+details.claim-group > summary::-webkit-details-marker { display: none; }
+details.claim-group > summary .group { margin: 0; }
+details.claim-group > summary .count { white-space: nowrap; }
+details.claim-group > summary .count::after { content: "  +"; }
+details.claim-group[open] > summary .count::after { content: "  \2212"; }
+details.claim-group > summary:hover .group { color: var(--green); }
+details.claim-group > summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+details.claim-group[open] { margin-bottom: 2.5rem; }
 details.claimant { border-bottom: 1px solid var(--rule); }
 details.claimant > summary { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 1rem; gap: 1.25rem; align-items: baseline; padding-block: 1rem; cursor: pointer; list-style: none; }
 details.claimant > summary::-webkit-details-marker { display: none; }
