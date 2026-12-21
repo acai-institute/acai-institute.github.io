@@ -6,7 +6,7 @@
 <title>The record | Artificial Consciousness Accountability Institute</title>
 <meta name="description" content="A public register of who has claimed that an artificial system is conscious, and whether their conduct matches the claim.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=17">
+<link rel="stylesheet" href="assets/site.css?v=18">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,6 +40,11 @@
 <section class="section tint" id="claims">
   <div class="wrap">
     <h2>The claims</h2>
+    <div class="claim-search" hidden>
+      <label for="claim-q">Search the record</label>
+      <input type="search" id="claim-q" placeholder="A name, a role, or words from a claim" autocomplete="off" spellcheck="false">
+      <p class="claim-status" aria-live="polite"></p>
+    </div>
     <div class="claims">
       <h3 class="group">Claims that Artificial Systems are Conscious <span class="count">9</span></h3>
       <details class="claimant" name="claims" data-date="2026-10-16" id="schneider">
@@ -407,6 +412,7 @@
 <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></a>
 <script>(function(){var b=document.querySelector('.to-top');function f(){b.classList.toggle('show',window.scrollY>600);}window.addEventListener('scroll',f,{passive:true});f();})();</script>
 <script>(function(){var b=document.querySelector('.menu-button'),n=document.getElementById('site-nav');if(!b||!n)return;document.documentElement.classList.add('js');b.hidden=false;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);});})();</script>
-<script src="assets/news.js?v=14"></script>
+<script>(function(){var box=document.querySelector('.claim-search'),q=document.getElementById('claim-q'),st=document.querySelector('.claim-status'),wrap=document.querySelector('.claims');if(!box||!q||!wrap)return;function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2018\u2019]/g,"'");}var groups=[].map.call(wrap.querySelectorAll('h3.group'),function(h){var c=h.querySelector('.count'),items=[],n=h.nextElementSibling;while(n&&n.tagName==='DETAILS'){items.push({el:n,text:norm(n.textContent)});n=n.nextElementSibling;}return{h:h,c:c,total:items.length,items:items};});var all=groups.reduce(function(a,g){return a+g.total;},0);function run(){var words=norm(q.value).split(/\s+/).filter(Boolean),shown=0;groups.forEach(function(g){var k=0;g.items.forEach(function(it){var ok=words.every(function(w){return it.text.indexOf(w)>-1;});it.el.hidden=!ok;if(!ok)it.el.open=false;if(ok)k++;});g.h.hidden=k===0;if(g.c)g.c.textContent=words.length?k+' of '+g.total:g.total;shown+=k;});st.textContent=words.length?(shown?shown+' of '+all+' entries match.':'No entries match. Try a surname or a single word.'):'';}q.addEventListener('input',run);q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';run();}});box.hidden=false;})();</script>
+<script src="assets/news.js?v=15"></script>
 </body>
 </html>
