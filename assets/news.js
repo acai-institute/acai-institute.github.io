@@ -3,7 +3,7 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { for (var e = d; e; e = e.parentElement) if (e.tagName === "DETAILS") e.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
-    ["21 Dec", "record.html", "The record: 102 new claimants", "Among them Alan Turing, Thomas Nagel, Peter Singer, Fei-Fei Li and Samuel Butler, whose claim dates from 1872."],
+    ["21 Dec", "record.html", "The record now holds 154 claimants", "102 added today, among them Alan Turing, Thomas Nagel, Peter Singer, Elon Musk and the Dalai Lama."],
     ["21 Dec", "record.html#claims", "The record can now be searched", "By name, role, year or words from a claim."],
     ["21 Dec", "record.html#claims", "The record now runs newest first", "Within each group, the most recent claim is at the top."],
     ["20 Dec", "media.html", "Media page and press kit", "A fact sheet and the Institute's emblem, ready to download for press."],
