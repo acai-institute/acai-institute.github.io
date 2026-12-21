@@ -3,7 +3,9 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
-    ["21 Dec", "record.html", "The record: 22 claimants added", "Each group now runs from the most recent claim to the oldest, and the claims can be searched."],
+    ["21 Dec", "record.html", "The record: 22 new claimants", "Among them Fei-Fei Li, Martin Rees, Nick Cave, Michio Kaku and Samuel Butler, whose claim dates from 1872."],
+    ["21 Dec", "record.html#claims", "The record can now be searched", "By name, role, year or words from a claim."],
+    ["21 Dec", "record.html#claims", "The record now runs newest first", "Within each group, the most recent claim is at the top."],
     ["19 Dec", "governance.html#nielsen", "The table welcomes Jennifer L. Nielsen", "Physical sciences and philosophy. We are glad to have her counsel at the table."],
     ["18 Dec", "record.html", "The record: Anthropic, Dario Amodei, Thaddeus Claggett, and Mustafa Suleyman updated"],
     ["17 Dec", "principles.html", "Principles: what \u201cmachine\u201d means"],
