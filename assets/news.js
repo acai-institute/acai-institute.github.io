@@ -3,7 +3,7 @@
   function openHash() { var h = location.hash.slice(1); if (!h) return; var d = document.getElementById(h); if (d && d.tagName === "DETAILS") { for (var e = d; e; e = e.parentElement) if (e.tagName === "DETAILS") e.open = true; d.scrollIntoView(); } }
   window.addEventListener("hashchange", openHash); openHash();
   var items = [
-    ["21 Dec", "record.html", "The record: 40 new claimants", "Among them Fei-Fei Li, Martin Rees, Michael Pollan, Ted Chiang and Samuel Butler, whose claim dates from 1872."],
+    ["21 Dec", "record.html", "The record: 43 new claimants", "Among them Fei-Fei Li, Martin Rees, Michael Pollan, Ted Chiang and Samuel Butler, whose claim dates from 1872."],
     ["21 Dec", "record.html#claims", "The record can now be searched", "By name, role, year or words from a claim."],
     ["21 Dec", "record.html#claims", "The record now runs newest first", "Within each group, the most recent claim is at the top."],
     ["20 Dec", "media.html", "Media page and press kit", "A fact sheet and the Institute's emblem, ready to download for press."],
