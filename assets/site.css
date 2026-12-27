@@ -535,3 +535,8 @@ details.argument > summary:focus-visible { outline: 2px solid var(--green); outl
 .claim-search input { width: 100%; font: inherit; font-size: 1rem; padding: 0.7rem 0.9rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); color: var(--ink); }
 .claim-search input:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-color: var(--green); }
 .claim-status { min-height: 1.4rem; margin: 0.5rem 0 0; font-size: 0.95rem; color: var(--ink-soft); }
+
+/* The record: the group that sets the question aside stands apart from those that answer it */
+details.claim-group.apart { margin-block: 4.5rem; }
+details.claim-group.apart > summary .group { font-weight: 400; border-bottom-width: 1px; }
+.group-note { margin: 0.8rem 0 0; font-size: 1rem; color: var(--ink-soft); }
